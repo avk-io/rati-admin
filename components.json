@@ -1,0 +1,42 @@
+{
+  "$schema": "https://ui.shadcn.com/components.json",
+  "style": "new-york",
+  "rsc": true,
+  "tailwind": {
+    "config": "tailwind.config.ts",
+    "css": "src/app/ui.css",
+    "baseColor": "slate",
+    "cssVariables": true
+  },
+  "aliases": {
+    "components": "@/components",
+    "utils": "@/utils"
+  },
+  "src": "@/src",
+  "components": {
+    "button": {
+      "component": "button",
+      "sideEffects": true
+    },
+    "input": {
+      "component": "input",
+      "sideEffects": true
+    },
+    "dropdown-menu": {
+      "component": "dropdown-menu",
+      "sideEffects": true
+    },
+    "alert": {
+      "component": "alert",
+      "sideEffects": true
+    },
+    "avatar": {
+      "component": "avatar",
+      "sideEffects": true
+    },
+    "tooltip": {
+      "component": "tooltip",
+      "sideEffects": true
+    }
+  }
+}

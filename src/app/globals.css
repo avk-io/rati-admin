@@ -1,26 +1,43 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #f8fcfc;
+  --foreground: #0d1b2a;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+  --font-sans: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --color-sage-50: #f8fcfc;
+  --color-sage-100: #e2f6f6;
+  --color-sage-200: #c5f1f1;
+  --color-sage-300: #a7ecec;
+  --color-sage-400: #5a8a90;
+  --color-sage-500: #3d6d74;
+  --color-sage-600: #2b5a63;
+  --color-sage-700: #234955;
+  --color-sage-800: #1b3648;
+  --color-sage-900: #13283d;
+  --color-sage-950: #0d1b2a;
+
+  --color-clay-50: #fdf2f2;
+  --color-clay-100: #fccfcf;
+  --color-clay-200: #fab0b0;
+  --color-clay-300: #f89191;
+  --color-clay-400: #e85d5d;
+  --color-clay-500: #d94141;
+  --color-clay-600: #c82333;
+  --color-clay-700: #a71d2a;
+  --color-clay-800: #861822;
+  --color-clay-900: #66121a;
+  --color-clay-950: #4a0010;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans);
 }
